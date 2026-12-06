@@ -8,10 +8,12 @@
 *{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
 body{background:#fff7ed;color:#333}
 header{background:#fff;padding:15px 20px;display:flex;justify-content:space-between;align-items:center;box-shadow:0 2px 10px rgba(0,0,0,.1);position:sticky;top:0;z-index:100}
-header h1{font-size:18px;color:#ea580c}
+header h1{font-size:15px;color:#ea580c;line-height:1.2}
+header h1 span{font-size:11px;color:#1e293b}
 nav a{margin-left:15px;text-decoration:none;color:#333;font-weight:bold;font-size:14px}
-.hero{background:linear-gradient(rgba(0,0,0,.5),rgba(0,0,0,.5)),url('fete.jpg');background-size:cover;background-position:center;color:#fff;text-align:center;padding:80px 20px}
-.hero h2{font-size:32px;margin-bottom:15px}
+.hero{background:linear-gradient(rgba(0,0,0,.55),rgba(0,0,0,.55)),url('fete.jpg');background-size:cover;background-position:center;color:#fff;text-align:center;padding:80px 20px}
+.hero h2{font-size:32px;margin-bottom:10px}
+.hero .france{background:#ea580c;display:inline-block;padding:8px 18px;border-radius:25px;font-weight:bold;font-size:16px;margin-bottom:15px;letter-spacing:1px}
 .hero p{font-size:18px;margin-bottom:20px}
 .btn{display:inline-block;background:#ea580c;color:#fff;padding:12px 22px;border-radius:25px;text-decoration:none;margin:5px;font-weight:bold}
 .btn2{background:#fff;color:#ea580c}
@@ -23,7 +25,6 @@ h3{font-size:26px;color:#ea580c;margin-bottom:20px;text-align:center}
 .card h4{color:#ea580c;margin-bottom:8px}
 .card img{width:100%;border-radius:10px;margin-bottom:10px}
 .pres{background:#fff7ed;text-align:center;border-radius:15px;padding:30px}
-.pres img{width:150px;height:150px;object-fit:cover;border-radius:50%;border:4px solid #ea580c}
 .horaires{background:#fff;border-radius:15px;padding:25px;box-shadow:0 2px 10px rgba(0,0,0,.08)}
 .horaires table{width:100%;border-collapse:collapse}
 .horaires td{padding:12px;border-bottom:1px solid #eee}
@@ -34,62 +35,12 @@ footer{background:#111;color:#aaa;text-align:center;padding:20px;font-size:13px}
 </style>
 </head>
 <body>
-
-<header>
-<h1>🇸🇴 SOMALI GURUUB</h1>
-<nav><a href="#">Accueil</a><a href="#actions">Nos Actions</a><a href="#horaires">Horaires</a><a href="#presidente">Notre Présidente</a><a href="#contact">Contact</a></nav>
-</header>
-
-<div class="hero">
-<h2>Ouvert à tout le monde<br>Nous sommes là pour aider la communauté</h2>
-<p>FRANCE ASSOCIATION SOMALI GURUUB - Rouen NORMANDIE</p>
-<a class="btn" href="#actions">Découvrir nos actions</a>
-<a class="btn btn2" href="#contact">Nous contacter</a>
-<div class="tags"><span>Éducation</span><span>Solidarité</span><span>Accompagnement</span></div>
-</div>
-
-<section id="actions">
-<h3>Centre Guruub Formation</h3>
-<div class="grid">
-<div class="card"><img src="classe.jpg"><h4>1. Cours de Français</h4><p>Barashada Faransiiska qof kasta. Diyaarinta shaqo, is-dhexgal iyo hadal.</p></div>
-<div class="card"><img src="classe.jpg"><h4>2. Cours d'Arabe</h4><p>Barashada Carabiga carruurta iyo dadka waaweynba.</p></div>
-<div class="card"><h4>3. Aide aux Femmes</h4><p>Caawimaad dumarka, dhageysi sir ah, la socodka dumarka dhibaatooyinka la kulmay. Meel ammaan ah oo lagu dhageysto, lagu taageero.</p></div>
-<div class="card"><img src="reunion.jpg"><h4>4. Aide aux Réfugiés</h4><p>Caawimaad qaxootiga, caawimaad maamul, la socod sharci iyo bulsho ee qaxootiga iyo kuwa magangelyada dalbanaya.</p></div>
-</div>
-</section>
-
-<section id="presidente">
-<h3>Notre Présidente</h3>
-<div class="pres">
-<h4 style="font-size:24px;color:#111">Hamdi</h4>
-<p style="color:#ea580c;font-weight:bold">Présidente et Fondatrice</p>
-<p style="font-style:italic;margin-top:15px;font-size:18px">"Je suis là pour aider les gens et écouter les femmes."</p>
-</div>
-</section>
-
-<section id="horaires">
-<h3>Horaires des Cours</h3>
-<div class="horaires">
-<table>
-<tr><td><b>Jeudi</b></td><td>9h - 12h</td><td>Niveau A1</td></tr>
-<tr><td><b>Vendredi</b></td><td>9h - 12h</td><td>Niveau A2</td></tr>
-<tr><td><b>Samedi</b></td><td>14h - 16h</td><td></td></tr>
-</table>
-<p style="margin-top:15px;text-align:center;color:#666">Les cours ont lieu pendant la période scolaire. Inscription gratuite sur place.</p>
-</div>
-</section>
-
-<section id="contact">
-<div class="contact">
-<h3 style="color:#fff">Contact</h3>
-<p style="margin:10px 0">📞 Téléphone: <a href="tel:0780641664">0780641664</a></p>
-<p style="margin:10px 0">📧 Email: dijamaham@gmail.com<br>📧 Email: guruubsomali@gmail.com</p>
-<p style="margin:10px 0">📍 Lieu des cours: 24 Rue Pavée, 76100 Rouen</p>
-<p style="margin:10px 0">🏢 Adresse administrative: 13 Rue Jules Guesde, Sotteville-lès-Rouen</p>
-</div>
-</section>
-
-<footer>© 2024 ASSOCIATION SOMALI GURUUB NORMANDIE - Tous droits réservés - Association loi 1901</footer>
-
+<header><h1>🇫🇷 FRANCE ASSOCIATION<br><span>SOMALI GURUUB - Rouen</span></h1><nav><a href="#">Accueil</a><a href="#actions">Nos Actions</a><a href="#horaires">Horaires</a><a href="#presidente">Notre Présidente</a><a href="#contact">Contact</a></nav></header>
+<div class="hero"><div class="france">🇫🇷 FRANCE - ROUEN NORMANDIE</div><h2>Ouvert à tout le monde<br>Nous sommes là pour aider la communauté</h2><p>FRANCE ASSOCIATION SOMALI GURUUB</p><a class="btn" href="#actions">Découvrir nos actions</a><a class="btn btn2" href="#contact">Nous contacter</a><div class="tags"><span>Éducation</span><span>Solidarité</span><span>Accompagnement</span></div></div>
+<section id="actions"><h3>Centre Guruub Formation</h3><div class="grid"><div class="card"><img src="classe.jpg"><h4>1. Cours de Français</h4><p>Barashada Faransiiska qof kasta. Diyaarinta shaqo, is-dhexgal iyo hadal.</p></div><div class="card"><img src="classe.jpg"><h4>2. Cours d'Arabe</h4><p>Barashada Carabiga carruurta iyo dadka waaweynba.</p></div><div class="card"><h4>3. Aide aux Femmes</h4><p>Caawimaad dumarka, dhageysi sir ah, la socodka dumarka dhibaatooyinka la kulmay. Meel ammaan ah oo lagu dhageysto, lagu taageero.</p></div><div class="card"><img src="reunion.jpg"><h4>4. Aide aux Réfugiés</h4><p>Caawimaad qaxootiga, caawimaad maamul, la socod sharci iyo bulsho ee qaxootiga iyo kuwa magangelyada dalbanaya.</p></div></div></section>
+<section id="presidente"><h3>Notre Présidente</h3><div class="pres"><h4 style="font-size:24px">Hamdi</h4><p style="color:#ea580c;font-weight:bold">Présidente et Fondatrice</p><p style="font-style:italic;margin-top:15px;font-size:18px">"Je suis là pour aider les gens et écouter les femmes."</p></div></section>
+<section id="horaires"><h3>Horaires des Cours</h3><div class="horaires"><table><tr><td><b>Jeudi</b></td><td>9h - 12h</td><td>Niveau A1</td></tr><tr><td><b>Vendredi</b></td><td>9h - 12h</td><td>Niveau A2</td></tr><tr><td><b>Samedi</b></td><td>14h - 16h</td><td></td></tr></table><p style="margin-top:15px;text-align:center;color:#666">Les cours ont lieu pendant la période scolaire. Inscription gratuite sur place.</p></div></section>
+<section id="contact"><div class="contact"><h3 style="color:#fff">Contact</h3><p style="margin:10px 0">📞 Téléphone: <a href="tel:0780641664">0780641664</a></p><p style="margin:10px 0">📧 Email: dijamaham@gmail.com<br>📧 Email: guruubsomali@gmail.com</p><p style="margin:10px 0">📍 Lieu des cours: 24 Rue Pavée, 76100 Rouen</p><p style="margin:10px 0">🏢 Adresse administrative: 13 Rue Jules Guesde, Sotteville-lès-Rouen</p></div></section>
+<footer>© 2024 FRANCE ASSOCIATION SOMALI GURUUB NORMANDIE - Tous droits réservés - Association loi 1901</footer>
 </body>
 </html>
